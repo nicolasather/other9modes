@@ -9,5 +9,11 @@ Kho này giữ nguyên mã nguồn các chế độ đã được gỡ khỏi ga
 ## Nội dung (291 file)
 Civilization (+civprog chưa có, xem ghi chú), Survival, Archaeologist, Decipher, Historical Escape Room, Alien Archaeology, Reverse Evolution, Minimum Path, Tech Sudoku, Mega Challenge (weekly): component, lib, test, css `app/_*.css`, dữ liệu `data/`, tài nguyên `public/`, tài liệu `docs/civilization-overhaul`, hướng dẫn `lib/guide/*`, `ModeHub.tsx` bản cũ, `ModeStage`, `ModeBackdrop`, `ModeHelp`, `WorkspaceShell`.
 
+## Lô 2 (MANIFEST.batch2.sha256)
+Hệ thống mode-packets của `creative` (lib/server/creative/modes, route mode-packets, MODE_AI_CONTRACTS.md), survivalPrimer và các test chỉ dành cho chế độ.
+
+## Nhánh chore
+Xem `chore-branch-0776439/README.md` (70 file; không phải 71).
+
 ## Khôi phục
 Sao chép các thư mục vào evosandbox ở commit nguồn để chạy lại; hoặc checkout commit đó. Các chế độ cần thêm `lib/modes`, `lib/profile`, `lib/save`, `lib/museum` của evosandbox.
